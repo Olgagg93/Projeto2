@@ -6,6 +6,7 @@ format:
      theme: sandstone
      mainfont: "Montserrat"
      orientation: columns
+     embed-resources: true
      expandable: True
      scrolling: False
      nav-buttons:
@@ -132,6 +133,7 @@ body,
 </style>
 ```
 
+
 ```{r}
 #| include: false
 library(ggplot2)
@@ -141,7 +143,7 @@ library(geobr)
 library(plotly)
 library(crosstalk)
 
-dados <- readxl::read_xlsx("projetoII.xlsx")
+dados <- readRDS("dados_dashboard.rds")
 
 
 # 1. INDICADORES PARA VALUEBOXES E GRÁFICOS — ABA 1 E ABA 2
